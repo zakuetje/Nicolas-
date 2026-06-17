@@ -1,0 +1,6 @@
+{
+  "name": "laneapparel",
+  "description": "Android app with web view for laneapparel.co.ls, featuring a navigation drawer and pull-to-refresh functionality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
